@@ -1,0 +1,23 @@
+name: StatsPlus
+description: ${project.description}
+version: '${project.version}'
+
+main: dev.trick.statsplus.StatsPlus
+api-version: '1.21.11'
+folia-supported: true
+
+authors: [ dc_trick ]
+website: https://dc.exenos.in
+
+softdepend: [ PlaceholderAPI ]
+
+commands:
+  statsplus:
+    description: Place and manage permanent stats boards
+    usage: /statsplus <place|remove|list|reload>
+    permission: statsplus.admin
+
+permissions:
+  statsplus.admin:
+    description: Place, remove and reload stats boards
+    default: op

@@ -1,0 +1,70 @@
+board:
+  distance: 4.5
+  view-distance: 24
+  scale: 1.0
+  refresh-ticks: 20
+  look-at-viewer: true
+  copy-equipment: false
+  animate: true
+  spin: true
+  flip-icons: false
+
+sounds:
+  click: ui.button.click
+  page: item.book.page_turn
+
+style:
+  tile-block: black_concrete
+  pedestal-block: polished_blackstone
+  name: "<white><bold>{player}"
+  info: "<green>● ONLINE</green>  <dark_gray>/</dark_gray>  {color}<bold>{period}"
+  subtitle: "<#9a9a9a>%statistic_time_played% played"
+  tile-label: "{color}{label}"
+  tile-value: "<white><bold>{value}"
+  tab: "<#8a8a8a>{label}"
+  tab-selected: "{color}<bold>{label}"
+
+periods:
+  all_time:
+    icon: NETHER_STAR
+    label: ALL TIME
+    color: "#ff4d4d"
+    accent: red_concrete
+  monthly:
+    icon: RECOVERY_COMPASS
+    label: MONTHLY
+    color: "#b07cff"
+    accent: purple_concrete
+  weekly:
+    icon: CLOCK
+    label: WEEKLY
+    color: "#4dd8ff"
+    accent: light_blue_concrete
+  daily:
+    icon: SUNFLOWER
+    label: DAILY
+    color: "#ffd23d"
+    accent: yellow_concrete
+
+tiles:
+  - { icon: IRON_SWORD, label: KILLS, value: "%statistic_player_kills%" }
+  - { icon: SKELETON_SKULL, label: DEATHS, value: "%statistic_deaths%" }
+  - { icon: ZOMBIE_HEAD, label: MOB KILLS, value: "%statistic_mob_kills%" }
+  - { icon: CLOCK, label: PLAYTIME, value: "%statistic_time_played%" }
+  - { icon: EMERALD, label: TRADES, value: "%statistic_traded_with_villager%" }
+  - { icon: FEATHER, label: JUMPS, value: "%statistic_jump%" }
+
+messages:
+  prefix: "<#ff4d4d><bold>STATS</bold></#ff4d4d> <dark_gray>»</dark_gray> "
+  no-permission: "<gray>You don't have permission to do that."
+  player-only: "<gray>Only players can do that."
+  reloaded: "<gray>Config reloaded."
+  usage: "<gray>/{label} place [name] <dark_gray>|</dark_gray> remove [name] <dark_gray>|</dark_gray> list <dark_gray>|</dark_gray> reload"
+  placed: "<gray>Placed board <white>{id}</white>."
+  removed: "<gray>Removed board <white>{id}</white>."
+  exists: "<gray>A board named <white>{id}</white> already exists."
+  unknown: "<gray>No board named <white>{id}</white>."
+  none-nearby: "<gray>No placed board within 10 blocks. Use <white>/statsplus remove [name]</white>."
+  list: "<gray>Placed boards: <white>{count}</white>"
+  list-entry: "<dark_gray>- </dark_gray><white>{id}</white> <gray>{world} {x}, {y}, {z}"
+  invalid-name: "<gray>Board names can only use letters, numbers, - and _."
