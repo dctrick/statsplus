@@ -2,4 +2,4 @@
 
 Images will come here wait for it
 
-https://github.com/dctrick/statsplus/blob/main/image.png
+![StatsPlus](https://raw.githubusercontent.com/dctrick/statsplus/main/image.png)
