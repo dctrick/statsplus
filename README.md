@@ -24,11 +24,12 @@ PlaceholderAPI is not required to run the plugin, but placeholders such as `%sta
 
 ## Installation
 
-1. Install a compatible Paper or Folia server.
-2. Place `StatsPlus-1.0.jar` in the server's `plugins` directory.
-3. Optionally install PlaceholderAPI.
-4. Start the server to generate `plugins/StatsPlus/config.yml`.
-5. Use `/statsplus reload` after changing the configuration.
+1. Download `StatsPlus-1.0.jar` from the [latest release](https://github.com/dctrick/statsplus/releases/latest).
+2. Install a compatible Paper or Folia server.
+3. Place `StatsPlus-1.0.jar` in the server's `plugins` directory.
+4. Optionally install PlaceholderAPI.
+5. Start the server to generate `plugins/StatsPlus/config.yml`.
+6. Use `/statsplus reload` after changing the configuration.
 
 ## Usage
 
